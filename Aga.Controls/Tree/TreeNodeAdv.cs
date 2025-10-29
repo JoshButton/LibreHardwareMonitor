@@ -245,8 +245,8 @@ namespace Aga.Controls.Tree
 			{
 				if (_parent != null)
 				{
-					int index = Index;
-					if (index < _parent.Nodes.Count - 1)
+					int index = _parent.Nodes.IndexOf(this);
+					if (index != -1 && index < _parent.Nodes.Count - 1)
 						return _parent.Nodes[index + 1];
 				}
 				return null;
